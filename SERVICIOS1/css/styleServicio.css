@@ -1,0 +1,276 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0%;
+  padding-top: 140px; 
+}
+
+.logo img {
+  height: 95px;      
+  width: 95px;
+}
+
+.cabecera-transparente {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;                   
+  display: flex;
+  justify-content: space-between;
+  align-items: center;            
+  padding: 20px 100px;
+  background-color: rgba(255, 255, 255, 0.1);
+  z-index: 1000;
+}
+
+.menucito{
+  position: absolute;                
+  left: 50%;
+  transform: translateX(-50%);       
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+  margin: 0;
+  padding: 0;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: #080808;
+  font-weight: bold;
+  font-size: 25px;  
+  transition: color 0.3s ease;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+nav ul li a:hover {
+  color: #0038f1;
+}
+
+.video-titulo {
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: -1;
+  position: fixed;
+}
+
+.video-fondo {
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: -1;
+  position: relative;
+}
+
+.galeria_costa {
+  position: relative;
+  background-size: contain;
+  background-position: center;
+  background-repeat: no-repeat;
+  min-height: 100vh;
+  opacity: 0.3;
+}
+
+.galeria_costa:hover {
+  opacity: 1;
+  transition: opacity 0.3s ease;
+}
+
+.galeria_sierra {
+  position: relative; 
+  background-size: contain; 
+  background-position: center;
+  background-repeat: no-repeat;
+  min-height: 118vh;
+  margin-top:20px;
+  opacity: 0.5;
+}
+
+.galeria_sierra:hover {
+  opacity: 1;
+  transition: opacity 0.3s ease;
+}
+
+.galeria_selva {
+  position: relative; 
+  background-size: contain; 
+  background-position: center;
+  background-repeat: no-repeat;
+  min-height: 118vh;
+  background-color: transparent; 
+  margin-top:20px;
+  opacity: 0.5;
+}
+
+.galeria_selva:hover {
+  opacity: 1; 
+  transition: opacity 0.3s ease;
+}
+
+#boton_costa {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  padding: 15px 15px;
+  border-radius: 10px;
+  background-color: lab(97.65% 0.15 1.66 / 0.718);
+  text-align: center;
+ }
+
+#boton_sierra {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  padding: 15px 15px;
+  border-radius: 10px;
+  background-color: lab(97.65% 0.15 1.66 / 0.718);
+  text-align: center;
+}
+
+#boton_selva {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  padding: 15px 15px;
+  border-radius: 10px;
+  background-color: lab(97.65% 0.15 1.66 / 0.718);
+  text-align: center;
+}
+
+.select-destinos_costa:hover {
+  background-color: #4ce0fa;
+  color: rgb(23, 44, 238);
+  font-family: monospace;
+}
+
+.select-destinos_sierra:hover {
+  background-color: #4ce0fa;
+  color: rgb(23, 44, 238);
+  font-family: monospace;
+}
+
+.select-destinos_selva:hover {
+  background-color: #4ce0fa;
+  color: rgb(23, 44, 238);
+  font-family: monospace;
+}
+
+.reserva_costa select {
+  padding: 10px;
+  color: #273db4;
+  font-size: 18px;
+  margin: 0px;
+  font-family: 'Franklin Gothic Medium';
+  background-color: #8ecfe2;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+.reserva_sierra select {
+  padding: 10px;
+  color: #273db4;
+  font-size: 18px;
+  margin: 0px;
+  font-family: 'Franklin Gothic Medium';
+  background-color: #8ecfe2;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+ 
+.reserva_selva select {
+  padding: 10px;
+  color: #273db4;
+  font-size: 18px;
+  margin: 0px;
+  font-family: 'Franklin Gothic Medium';
+  background-color: #8ecfe2;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+.reserva select {      
+  padding: 10px;
+  color: #273db4;
+  font-size: 18px;
+  margin: 0px;
+  font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+  background-color: #8ecfe2;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-weight: bold;
+}
+
+.reserva {
+  background-color:rgb(227, 249, 250);
+  text-align: center;
+  padding: 10px 10px 10px 10px;
+  margin: 10px 530px 10px 530px;
+  border-radius: 15px;
+  opacity: 0.8;
+}
+
+.reserva:hover {
+  opacity: 1; 
+  transition: opacity 0.3s ease;
+}
+
+.reserva_slogan {
+  background-color:rgb(227, 249, 250);
+  text-align: center;
+  padding: 10px 10px 10px 10px;
+  margin: 10px 10px 10px 10px;
+  opacity: 0.8;
+}
+
+.boton-numero {
+  background-color: #e3ebff;
+  color: black;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 20%;
+  font-size: 18px;
+  cursor: pointer;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.boton-numero:hover {
+  background-color: #42f3ea;
+  color: #3c17c0;
+  font-weight: bold;
+}
+
+footer {
+  text-align: center;
+  background-color: #F4F7FF;
+  border-radius: 25px;
+  padding: 30px;
+  text-shadow: 5px 5px 5px  rgb(135, 206, 235);
+  font-size: 30px;
+  font-weight: bold;
+  color: black;
+
+}
+
+footer p {
+  margin: 30px 0;
+}
+
+span{
+  font-weight: bold;
+  font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+  color: rgb(19, 150, 47);
+  text-shadow: 5px 5px 5px rgb(182, 241, 167);
+}
